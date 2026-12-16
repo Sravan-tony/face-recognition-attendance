@@ -4,8 +4,8 @@ Contactless classroom attendance: register students once, then the camera marks 
 
 ![Python](https://img.shields.io/badge/-Python-informational) ![OpenCV](https://img.shields.io/badge/-OpenCV-informational) ![dlib](https://img.shields.io/badge/-dlib-informational) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-informational) ![Computer Vision](https://img.shields.io/badge/-Computer%20Vision-informational)
 
-![Demo](docs/demo.gif)
-<!-- TODO: record a 10–20 s demo and save it as docs/demo.gif -->
+<!-- TODO: record a 10–20 s demo, save it as docs/demo.gif, then add this line here:
+![Demo](docs/demo.gif) -->
 
 ## Overview
 Each face is converted to a 128-dimensional embedding by a deep ResNet (dlib via `face_recognition`). A linear SVM trained on those embeddings identifies registered students; low-probability matches are rejected as *Unknown*. Attendance is written once per student per day, and a report script computes attendance percentage across days.
@@ -19,7 +19,7 @@ Each face is converted to a 128-dimensional embedding by a deep ResNet (dlib via
 
 ## Architecture
 ```mermaid
-flowchart LR
+flowchart TD
   C[Camera] --> D[Face detection HOG]
   D --> E[128-D embedding ResNet]
   E --> S[SVM classifier]
