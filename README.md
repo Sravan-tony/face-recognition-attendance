@@ -85,7 +85,7 @@ Manual test protocol: register N people, run with each person and with an unregi
 - Run on a Raspberry Pi at the classroom door
 
 ## Related
-Part of my [embedded & AI project collections](https://github.com/YOUR_GITHUB_USERNAME/raspberry-pi-iot-projects): [Arduino](https://github.com/YOUR_GITHUB_USERNAME/arduino-projects) · [Raspberry Pi & IoT](https://github.com/YOUR_GITHUB_USERNAME/raspberry-pi-iot-projects) · [AI & ML](https://github.com/YOUR_GITHUB_USERNAME/ai-ml-projects)
+Part of my [embedded & AI project collections](https://github.com/Sravan-tony/raspberry-pi-iot-projects): [Arduino](https://github.com/Sravan-tony/arduino-projects) · [Raspberry Pi & IoT](https://github.com/Sravan-tony/raspberry-pi-iot-projects) · [AI & ML](https://github.com/Sravan-tony/ai-ml-projects)
 
 ## License
 MIT
